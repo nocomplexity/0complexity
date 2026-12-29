@@ -19,7 +19,7 @@ Currently, I lead initiatives at NoComplexity.com, an innovative IT company focu
 :gutter: 3 
 
 :::{grid-item-card}
-:link: https://nocomplexity.com/documents/securityarchitecture/introduction.html
+:link: https://nocomplexity.github.io/securitybydesign/
 :link-type: url
 {octicon}`book;2em;caption-text` **Open Security Reference Architecture**        
 ^^^
@@ -28,7 +28,7 @@ Use this Playbook to create better and faster security solutions for your securi
 :::
 
 :::{grid-item-card}
-:link: https://nocomplexity.com/documents/securitybydesign/intro.html
+:link: https://nocomplexity.github.io/securitybydesign/
 :link-type: url
 {octicon}`book;2em;caption-text` **Security By Design**        
 ^^^

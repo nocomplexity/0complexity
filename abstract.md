@@ -13,7 +13,7 @@ So use our [zero design complexity principles](principles) to prevent IT complex
 
 This document specifies principles to prevent complexity when designing large scale business IT systems. Discussion and suggestions for improvements of this memo are welcome and encouraged. Just create an issue or pull request at https://github.com/nocomplexity/0complexity. 
 
-Distribution of this memo in any form is encouraged, so please share the [link](https://0complexity.readthedocs.io/en/latest/) ! 
+Distribution of this memo in any form is encouraged, so please share the [link](https://github.com/nocomplexity/0complexity) ! 
 
 
 

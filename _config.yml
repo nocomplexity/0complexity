@@ -106,13 +106,13 @@ sphinx:
         use_issues_button: True           
         logo:
            text: ØComplexity Design Principles
-        extra_footer: '<p><a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a> © Copyright 2024, <a href="https://bm-support.org/"> BM-Support.org</a> & Maikel Mardjan. This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.</p>'  
+        extra_footer: '<p><a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a> © Copyright 2023-2027, <a href="https://bm-support.org/"> BM-Support.org</a> & Maikel Mardjan. This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.</p>'  
       epub_basename: 'ØComplexity Design Principles'
       epub_use_index: true
       epub_description: 'ØComplexity Design Principles'
       epub_author: 'Maikel Mardjan'
       epub_publisher: 'BM-Support.org'
-      epub_copyright: '© Copyright 2024, BM-Support.org. This work is licensed under a Creative Commons Attribution-ShareAlike 4.0'
+      epub_copyright: '© Copyright 2027, BM-Support.org. This work is licensed under a Creative Commons Attribution-ShareAlike 4.0'
       epub_tocdup: true
       epub_use_index: true
       epub_tocscope: includehidden

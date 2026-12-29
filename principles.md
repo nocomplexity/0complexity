@@ -328,7 +328,7 @@ Somewhere, there seems to be a magical number of people, systems, applications, 
 
 
 ```{tip} 
-**Privacy by design. Needs [Security-By-Design](https://nocomplexity.com/documents/securitybydesign/intro.html). Without security, no privacy!**
+**Privacy by design. Needs [Security-By-Design](https://nocomplexity.github.io/securitybydesign/). Without security, no privacy!**
 ```
  
 
